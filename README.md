@@ -2,6 +2,8 @@
 
 Classificador de avaliações de produtos em português com BERTimbau ajustado em avaliações B2W.
 
+Site: murilopes7.github.io/sentimentosBERT
+
 ## Organização
 - `api/`: API FastAPI (`POST /prever`, `GET /health`).
 - `docs/`: página estática HTML/CSS/JS para GitHub Pages.
